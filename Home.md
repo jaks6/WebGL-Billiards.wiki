@@ -13,6 +13,7 @@
  * The plan is to add environment mapping to make the balls reflective.
 * The camera can be controlled using the mouse.
  * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
+ * The camera controls update the white balls "forward vector" which is used to determine where to apply a force impulse as defined in Cannon.js
 * The balls collide and bounce from walls
  * Decided on using Cannon.js to complement three.js
 * A 3D model of the tabletop
