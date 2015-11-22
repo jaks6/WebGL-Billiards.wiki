@@ -8,6 +8,9 @@
 [Try here](http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
 
 * Basic scene with shiny balls
+ * The balls use a THREE.MeshPhongMaterial and cast shadows.
+* The camera can be controlled using the mouse.
+ * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
 * The balls collide and bounce from walls
  * Decided on using Cannon.js to complement three.js
 * A 3D model of the tabletop
