@@ -8,7 +8,9 @@
 [Try here](http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
 
 * Basic scene with shiny balls
- * The balls use a THREE.MeshPhongMaterial and cast shadows.
+ * The balls use a _THREE.MeshPhongMaterial_.
+ * Two _THREE.SpotLights_ are placed above the table, these make the balls and the table cast shadows.
+ * The plan is to add environment mapping to make the balls reflective.
 * The camera can be controlled using the mouse.
  * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
 * The balls collide and bounce from walls
