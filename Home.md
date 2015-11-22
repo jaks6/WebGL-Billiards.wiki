@@ -7,7 +7,7 @@
 
 [Try here](http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
 
-* Basic scene with shiny balls
+## Basic scene with shiny balls
  * The balls use a _THREE.MeshPhongMaterial_.
  * Two _THREE.SpotLights_ are placed above the table, these make the balls and the table cast shadows.
  * The plan is to add environment mapping to make the balls reflective.
@@ -16,7 +16,7 @@
  * The camera controls update the white balls "forward vector" which is used to determine where to apply a force impulse as defined in Cannon.js
 * The balls collide and bounce from walls
  * Decided on using Cannon.js to complement three.js
-* A 3D model of the tabletop
+## A 3D model of the tabletop
  * Initially constructed in Google Sketchup, then exported to Blender and then to three.js json format
  * Some edges aren't not round enough
  * The default scale doesn't match our convention of 1 unit = 1 cm, need change either the convention or the model
