@@ -3,8 +3,7 @@
 * Ability to play classic 8-ball pool in the same browser instance by taking turns
 * Ability to play a modified version of 8-ball pool with a possibility to sabotage the other player
 
-### Progress so far
-
+### Progress so far:
 [Try here](http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
 
 ## Basic scene with shiny balls
