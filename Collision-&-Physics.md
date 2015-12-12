@@ -1,6 +1,6 @@
 On this page, an overview of our approach to implementing the physics and most importantly, the **collision** of objects.
 
-We are using [Cannon.js library](http://www.cannonjs.org/), which is a physics engine that provides a way to describe objects' rigid shapes, their behavior when colliding, mass, and so on.
+We are using the [Cannon.js library](http://www.cannonjs.org/), which is a physics engine that provides a way to describe objects' rigid shapes, their behavior when colliding, mass, and so on.
 
 We have 2 types of rigid shapes (bodies) in our game world:
 1. Static bodies - these have a mass of 0 and they never move, however they affect non-static objects.
