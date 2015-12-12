@@ -16,10 +16,15 @@ We did some experimentation, there are software tools for decomposing a concave 
 The Cannon.js library provides built-in [implementation](http://schteppe.github.io/cannon.js/docs/classes/Heightfield.html) of heightfields. This means you can provide an array of height data and you get a body with corresponding height values. This is often used for the landscapes of games (hills, valleys, etc.). However, because of how easy it is to define a heightfield, we decided to try whether we could use heightfields for our billiard table holes.
 
 ![Heightmap testing](https://dl.dropboxusercontent.com/u/16030070/cg-images/Heightmap-testing.jpg)
-The result was acceptable, however not very elegant, which is why we abandoned this idea.
+
+The result was sort of acceptable, however not very elegant nor flexible, which is why we abandoned this idea.
 
 ### Compound shape of arches
-The approach we ended up using was to create half-circles out of CANNON.js primitive shapes - namely boxes.
-Code was written which allowed generating an arch out of an arbitrary number of boxes. Because the number of boxes used is arbitrary, we can easily tweak this number to find a balance between performance and realism (Or add a setting for users adjust this setting according to their hardware).
+
+The approach we ended up using was to create arches out of CANNON.js primitive shapes - namely boxes.
+We developed code for generating an arch out of an arbitrary number of boxes. Because the number of boxes used is arbitrary, we can easily tweak this number to find a balance between performance and realism (Or add a setting for users adjust this setting according to their hardware).
+After all, this approach of using boxes is sub-optimal: it causes overhead, as several faces of the boxes will never collide with the ball, but the physics engine still runs calculations for all of the box faces.
+
+A possible improvement to this approach would be to create the arches out of custom [trimesh](http://schteppe.github.io/cannon.js/docs/classes/Trimesh.html) shapes.
 ![Arches](https://dl.dropboxusercontent.com/u/16030070/cg-images/arches.png)
-For a single hole, we used two arches, one of them aligned with the floor and made out of thicker overlapping boxes, which giving the impression of an even surface near the hole edge.
+For a single hole, we used two arches, one of them aligned with the floor and made out of thicker overlapping boxes, giving the impression of an even surface near the hole edge.
