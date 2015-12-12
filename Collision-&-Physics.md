@@ -7,6 +7,7 @@ We have 2 types of rigid shapes (bodies) in our game world:
 2. Non-static bodies -  these have a mass other than 0 and move around.
 
 The billiard balls are non-static, while the components of the table: holes, walls and floor are static bodies.
+
 ## Holes
 Creating the holes turned out to be non-trivial, as the holes are concave shapes, but a convex representation of them was necessary.
 
