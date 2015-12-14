@@ -9,13 +9,11 @@
 ## The Scene
 * The balls use a _THREE.MeshPhongMaterial_.
 * Two _THREE.SpotLights_ are placed above the table, these make the balls and the table cast shadows.
-
 * The balls collide and bounce from walls
 * For physics simulation, we are using [Cannon.js](http://www.cannonjs.org/) to complement three.js
 * The camera can be controlled using the mouse.
  * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
  * The camera controls update the white balls "forward vector" which is used to determine where to apply a force impulse as defined in Cannon.js ![](https://dl.dropboxusercontent.com/u/16030070/cg_0.png)
-
 * A guiding line helps the player aim. The length of drawing the line is determined by using THREE.js Rays
 * A wireframe mode exists, which depicts the collision bodies. This is can currently not be toggled during runtime, it must be set in main.js (debug = true)  prior to loading. See the picture below for an impression of this mode.
 ![debugmode](https://dl.dropboxusercontent.com/u/16030070/cg-images/debug.jpg)
