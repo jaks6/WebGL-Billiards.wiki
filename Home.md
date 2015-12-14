@@ -7,7 +7,7 @@
 [Try here] (http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
 
 ## The Scene
-* The balls use a _THREE.MeshPhongMaterial_.
+* The balls use a _THREE.MeshPhongMaterial_. The balls are textured and have a very simple environment map which gives the impression of reflecting the green table floor.
 * Two _THREE.SpotLights_ are placed above the table, these make the balls and the table cast shadows.
 * The balls collide and bounce from walls
 * For physics simulation, we are using [Cannon.js](http://www.cannonjs.org/) to complement three.js
