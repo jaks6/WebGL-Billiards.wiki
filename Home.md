@@ -1,5 +1,5 @@
 ### Overall goal
-
+* Give a realistic impression both look-wise (graphics) and feel-wise (physics) for playing pool.
 * Ability to play classic 8-ball pool in the same browser instance by taking turns
 * Ability to play a modified version of 8-ball pool with a possibility to sabotage the other player
 
@@ -27,14 +27,14 @@
 * Instead of programmed walls, we should be using [convex shapes](http://stackoverflow.com/questions/30675493/cannon-js-complex-shapes), if that doesn't work then preprogrammed walls it is :(
  * Observed problem: Pool tables are loosely specified ([even in World Pool-Billiard Association rules](http://www.wpa-pool.com/pdf/web/spec.pdf) - a technical drawing of the perfect table would have been nice). People don't seem to care as long as it "feels" and "behaves" right. Since most of the rules are defined by Americans or the British, the units everywhere are in inches, for which Sketchup was convenient because both imperial/metric units can be used.
 
+### Misc features
+A loading bar is displayed for loading texture and model assets before actually showing the HTML5 canvas.
 
 ### The road ahead (including, but not limited to)
 
 * Implement a gametype (turns. game state and rules)
 * Add a cue stick
 * Find a nice wood texture for the outer sides of the table
-* Create a GUI and load all assets before starting the game
 * Add/improve aiming (mouse movement is a bit too sensitive)
 * Improve lighting
-* Add environment mapping to make the balls reflective.
-* Try adding bumpmap for the table cloth surface
+* Try adding a bumpmap for the table cloth surface
