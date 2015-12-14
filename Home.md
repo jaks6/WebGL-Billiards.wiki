@@ -11,13 +11,19 @@
 * Two _THREE.SpotLights_ are placed above the table, these make the balls and the table cast shadows.
 * The balls collide and bounce from walls
 * For physics simulation, we are using [Cannon.js](http://www.cannonjs.org/) to complement three.js
-* The camera can be controlled using the mouse.
- * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
- * The camera controls update the white balls "forward vector" which is used to determine where to apply a force impulse as defined in Cannon.js ![](https://dl.dropboxusercontent.com/u/16030070/cg_0.png)
-* A guiding line helps the player aim. The length of drawing the line is determined by using THREE.js Rays
+
 * A wireframe mode exists, which depicts the collision bodies. This is can currently not be toggled during runtime, it must be set in main.js (debug = true)  prior to loading. See the picture below for an impression of this mode.
 ![debugmode](https://dl.dropboxusercontent.com/u/16030070/cg-images/debug.jpg)
 * A set of collision bodies exist for the table, allowing for reasonable behavior for getting the balls in the holes and bouncing off the walls. See [[ here | Collision & Physics ]] for details
+
+## Controls & hitting the ball
+* The camera can be controlled using the mouse.
+ * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
+ * The camera controls update the white balls "forward vector" which is used to determine where to apply a force impulse (as defined in Cannon.js) to the ball. ![](https://dl.dropboxusercontent.com/u/16030070/cg_0.png)
+* The user can choose the strength of their shot and aim their shot as described above.
+* A guiding line helps the player aim. The length of drawing the line is determined by looking at where a THREE.js Ray intersects with a the game area or balls.
+* CANNON.js also provides the ability to automatically put physics objects to sleep. In our case, if the balls velocity has stayed below a certain threshold for a long enough time, we put them to sleep. Sleeping bodies' collisions are not calculated for other sleeping bodies, saving computations.
+Secondly, we only allow the user to make a shot if the white ball is sleeping.
 
 ## A 3D model of the tabletop
 * Initially constructed in Google Sketchup, then exported to Blender and then to three.js json format
