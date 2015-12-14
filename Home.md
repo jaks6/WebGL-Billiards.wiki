@@ -3,20 +3,23 @@
 * Ability to play classic 8-ball pool in the same browser instance by taking turns
 * Ability to play a modified version of 8-ball pool with a possibility to sabotage the other player
 
-# Progress so far:
-[Try here](http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
+# Demo:
+[Try here] (http://jaks6.github.io/WebGL-Billiards/), hosting your own requires a web server
 
-## Basic scene with shiny balls
+## The Scene
 * The balls use a _THREE.MeshPhongMaterial_.
 * Two _THREE.SpotLights_ are placed above the table, these make the balls and the table cast shadows.
 
 * The balls collide and bounce from walls
-* Decided on using [Cannon.js](http://www.cannonjs.org/) to complement three.js
+* For physics simulation, we are using [Cannon.js](http://www.cannonjs.org/) to complement three.js
 * The camera can be controlled using the mouse.
  * The [OrbitControl module](http://threejs.org/examples/misc_controls_orbit) is used for this
  * The camera controls update the white balls "forward vector" which is used to determine where to apply a force impulse as defined in Cannon.js ![](https://dl.dropboxusercontent.com/u/16030070/cg_0.png)
 
-
+* A guiding line helps the player aim. The length of drawing the line is determined by using THREE.js Rays
+* A wireframe mode exists, which depicts the collision bodies. This is can currently not be toggled during runtime, it must be set in main.js (debug = true)  prior to loading. See the picture below for an impression of this mode.
+![debugmode](https://dl.dropboxusercontent.com/u/16030070/cg-images/debug.jpg)
+* A set of collision bodies exist for the table, allowing for reasonable behavior for getting the balls in the holes and bouncing off the walls. See [[ here | Collision & Physics ]] for details
 
 ## A 3D model of the tabletop
 * Initially constructed in Google Sketchup, then exported to Blender and then to three.js json format
