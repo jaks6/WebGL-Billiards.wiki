@@ -13,7 +13,7 @@
 * For physics simulation, we are using [Cannon.js](http://www.cannonjs.org/) to complement three.js
 
 * A wireframe mode exists, which depicts the collision bodies. This is can currently not be toggled during runtime, it must be set in main.js (debug = true)  prior to loading. See the picture below for an impression of this mode.
-![debugmode](https://dl.dropboxusercontent.com/u/16030070/cg-images/debug.jpg)
+![debugmode](https://www.dropbox.com/s/synuins2mkbuzqp/debug.jpg?dl=1)
 * A set of collision bodies exist for the table, allowing for reasonable behavior for getting the balls in the holes and bouncing off the walls. See [[ here | Collision & Physics ]] for details
 
 ## Controls & hitting the ball
